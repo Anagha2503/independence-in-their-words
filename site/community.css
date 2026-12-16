@@ -1,0 +1,54 @@
+/* Community contributions. Typography + colour are chosen from fixed CSS classes (never injected CSS). */
+:root{--cream:#F5E7CE;--c-yellow:#FFCA43;--coral:#FF5157;--c-teal:#4BC3BB;--lav:#B99AFF}
+.fc-cream{--c:#F5E7CE}.fc-yellow{--c:#FFCA43}.fc-coral{--c:#FF5157}.fc-teal{--c:#4BC3BB}.fc-lavender{--c:#B99AFF}
+.fs-handwritten{font-family:Caveat,cursive;font-weight:700;letter-spacing:0}
+.fs-bold{font-family:'Archivo Black',Impact,sans-serif;font-weight:400;letter-spacing:-.01em}
+.fs-playful{font-family:'Permanent Marker',Caveat,cursive;font-weight:400;letter-spacing:.01em}
+.fs-minimal{font-family:Inter,system-ui,sans-serif;font-weight:400;letter-spacing:.01em}
+
+/* on the wall */
+.c{position:absolute;white-space:normal;overflow-wrap:anywhere;line-height:1.08;text-align:left;color:var(--c,#F5E7CE);padding:2px 4px;transition:opacity .35s,transform .45s cubic-bezier(.2,.8,.2,1),filter .3s;transform:translate(var(--dx,0),var(--dy,0)) rotate(var(--r,0deg))}
+.c:hover,.c:focus-visible{transform:translate(var(--dx,0),var(--dy,0)) rotate(0deg) scale(1.08);z-index:5;filter:drop-shadow(0 0 12px var(--c,#F5E7CE))}
+#wall.flow .c{position:static;max-width:92%}
+
+#invite{position:absolute;right:5vw;bottom:6vh;z-index:5;font-family:Caveat,cursive;font-weight:700;font-size:28px;color:var(--yel);border:2px dashed var(--yel);border-radius:14px;padding:6px 18px;transform:rotate(-3deg);background:rgba(14,14,16,.6)}
+#invite small{display:block;font:400 12px Inter,sans-serif;color:var(--mute)}
+.seg{display:inline-flex;gap:0;border:1px solid var(--line);border-radius:99px;overflow:hidden}.seg button{padding:8px 14px;font-size:13px;min-height:40px;color:var(--mute)}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.cnote{font-size:13px;color:var(--mute);margin:10px 0 0;max-width:62ch}
+
+/* modal */
+.cm{position:fixed;inset:0;z-index:90;background:rgba(14,14,16,.92);display:none;padding:max(16px,env(safe-area-inset-top,0px)) 14px 24px;overflow:auto}
+.cm.open{display:flex}
+.cm .box{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:24px 22px;max-width:620px;width:100%;position:relative;margin:auto}
+.cm h3{font-size:clamp(30px,6vw,52px);margin:0 0 6px}.cm .sub{color:var(--mute);margin:0 0 14px}
+.cm textarea{width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px;font:400 18px/1.4 Inter,sans-serif;min-height:96px;resize:vertical}
+.cm .cnt{text-align:right;font-size:12px;color:var(--mute)}.cm .cnt.warn{color:var(--red)}
+.cm fieldset{border:0;padding:0;margin:16px 0 0;min-width:0}.cm legend{font-size:13px;color:var(--mute);padding:0;margin-bottom:6px}
+.cm .opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{position:relative}.opt input,.sw input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opt>span{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:14px;min-height:40px;line-height:22px}
+.opt input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.opt input:focus-visible+span,.sw input:focus-visible+.dot{outline:3px solid var(--yel);outline-offset:2px}
+.opt.sty>span{font-size:22px;line-height:24px;color:var(--ink)}.opt.sty small{font:400 11px Inter,sans-serif;margin-left:6px;opacity:.75}
+.sw{position:relative;width:44px;height:44px}.sw .dot{display:block;width:44px;height:44px;border-radius:50%;background:var(--c);border:3px solid var(--bg2);box-shadow:0 0 0 1px var(--line)}
+.sw input:checked+.dot{box-shadow:0 0 0 3px var(--ink)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pvwrap{margin:16px 0 0;border:1px dashed var(--line);border-radius:12px;background:var(--bg);padding:14px 16px;min-height:96px;display:flex;flex-direction:column;justify-content:center}
+.pvwrap small{font:600 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.pv{font-size:clamp(26px,6vw,40px);line-height:1.08;color:var(--c,#F5E7CE);overflow-wrap:anywhere;transform:rotate(-2deg);transform-origin:left}
+.pv.empty{opacity:.45}
+.cm .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;align-items:center}
+.cm .go{background:var(--yel);color:#0e0e10;font-weight:600;border-radius:99px;padding:12px 22px;min-height:44px}.cm .go:disabled{opacity:.5}
+.cm .alt{border:1px solid var(--line);border-radius:99px;padding:12px 18px;min-height:44px}
+.cm .skip{color:var(--mute);text-decoration:underline;padding:12px 8px;min-height:44px}
+.cm .clr{font-size:12px;color:var(--mute);text-decoration:underline;padding:4px 8px;margin-left:6px;min-height:28px}
+.cm .msg{font-size:14px;margin-top:10px;min-height:20px;color:var(--red)}
+.cm .hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.cm .big-quote{font-size:clamp(30px,6vw,50px);line-height:1.08;color:var(--c,#F5E7CE);overflow-wrap:anywhere;margin:6px 0 14px}
+.cm .box>.kick{display:block;margin-bottom:6px}
+.cm .priv{font-size:13px;color:var(--mute);background:rgba(255,255,255,.04);padding:10px 12px;border-radius:8px;margin:0 0 4px}
+
+/* always-visible entry point in the top bar */
+#hdrAdd{border-color:var(--yel)!important;color:var(--yel)}
+#hdrAdd:hover{background:var(--yel);color:#0e0e10}
+#voiceTools{margin:12px 0 0}#voiceNote{margin-top:10px}
