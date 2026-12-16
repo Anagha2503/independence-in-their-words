@@ -21,11 +21,26 @@ input,select,textarea{background:var(--bg2);border:1px solid var(--line);border-
 .agg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.agg section{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--bg2)}.agg h3{margin:0 0 8px;font-size:14px;color:var(--yel)}
 .row{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:13px;margin:5px 0}.bar{grid-column:1/3;height:5px;background:var(--line);border-radius:3px}.bar i{display:block;height:100%;background:var(--teal);border-radius:3px}
 .note{font-size:13px;color:var(--mute);background:rgba(255,255,255,.04);padding:10px 12px;border-radius:8px;margin:10px 0}
+.textlink{border:0;padding:4px 0;min-height:auto;border-radius:0;color:var(--teal);text-decoration:underline}
+.login-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:10px 0}.login-actions p{margin:0}
+.auth-panel{max-width:380px}.auth-panel label{display:block;margin:10px 0 4px;font-size:13px;color:var(--mute)}
+.auth-panel button.primary{background:var(--yel);color:#0e0e10;font-weight:600;border-color:var(--yel)}
+.auth-message{min-height:24px;margin:8px 0;color:var(--teal)}.auth-message.error{color:var(--red)}
 </style></head><body>
 <span class="kick">Private</span><h1>Moderation</h1>
 <div id="login" class="login"><p style="color:var(--mute)">Sign in with your Supabase admin account.</p>
 <label for="em">Email</label><input id="em" type="email" autocomplete="username"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password">
-<p><button id="go" style="background:var(--yel);color:#0e0e10;font-weight:600">Sign in</button></p><div class="err" id="lerr"></div></div>
+<div class="login-actions"><p><button id="go" style="background:var(--yel);color:#0e0e10;font-weight:600">Sign in</button></p><button id="forgot" class="textlink" type="button">Forgot password?</button></div><div class="err" id="lerr" role="status"></div></div>
+<section id="forgot-panel" class="auth-panel hide" aria-labelledby="forgot-title">
+<h2 id="forgot-title">Reset your password</h2><p style="color:var(--mute)">Enter the email address for your admin account. If it is registered, Supabase will email a recovery link.</p>
+<form id="forgot-form"><label for="recovery-email">Admin email</label><input id="recovery-email" type="email" autocomplete="email" required>
+<p><button class="primary" type="submit">Send recovery email</button> <button id="cancel-forgot" type="button">Back to sign in</button></p></form><div id="forgot-message" class="auth-message" role="status" aria-live="polite"></div></section>
+<section id="password-panel" class="auth-panel hide" aria-labelledby="password-title">
+<h2 id="password-title">Choose a new password</h2><p style="color:var(--mute)">Use at least 8 characters, then confirm it below.</p>
+<form id="password-form"><label for="new-password">New password</label><input id="new-password" type="password" autocomplete="new-password" minlength="8" required>
+<label for="confirm-password">Confirm new password</label><input id="confirm-password" type="password" autocomplete="new-password" minlength="8" required>
+<p><button class="primary" type="submit">Save new password</button></p></form><div id="password-message" class="auth-message" role="status" aria-live="polite"></div></section>
+<section id="password-done" class="auth-panel hide" aria-live="polite"><h2>Password updated</h2><p class="auth-message">Your password has been changed. Continue to the moderation dashboard.</p><button id="continue-admin" class="primary" type="button">Continue to dashboard</button></section>
 <div id="app" class="hide"><div class="acts"><button id="refresh">Refresh</button><button id="csv">Export CSV (current filters)</button><button id="out">Sign out</button></div>
 <div class="stats" id="stats"></div>
 <div class="filters" id="filters"></div>
@@ -33,10 +48,14 @@ input,select,textarea{background:var(--bg2);border:1px solid var(--line);border-
 <h2>Private overview</h2>
 <div class="note" id="aggnote"></div><div class="agg" id="agg"></div>
 <p class="note">These are descriptive counts of volunteered, self-selected submissions. They are not representative and not statistically significant. No qualitative themes are generated here; any theme coding you add should be labelled exploratory.</p></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="../supabase-config.js"></script>
 <script>
 const cfg=window.SUPABASE_CONFIG||{},$=s=>document.querySelector(s);
 const ok=cfg.url&&!/YOUR_/.test(cfg.url+cfg.anonKey);let token=null,rows=[];
+const ADMIN_REDIRECT='https://anagha2503.github.io/independence-in-their-words/admin/';
+const sbClient=ok&&window.supabase?.createClient?window.supabase.createClient(cfg.url,cfg.anonKey):null;
+let recoverySession=null;
 try{token=sessionStorage.getItem('iitw_admin')}catch(e){}
 const H=()=>({apikey:cfg.anonKey,Authorization:'Bearer '+token,'Content-Type':'application/json'});
 const REST=cfg.url+'/rest/v1/';
@@ -116,7 +135,23 @@ function csv(){
  const out='\ufeff'+[cols.join(',')].concat(view().map(x=>cols.map(c=>cell(x[c])).join(','))).join('\r\n');
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out],{type:'text/csv;charset=utf-8'}));a.download='community-submissions-'+new Date().toISOString().slice(0,10)+'.csv';document.body.appendChild(a);a.click();a.remove();
 }
-function signout(){token=null;try{sessionStorage.removeItem('iitw_admin')}catch(e){}$('#app').classList.add('hide');$('#login').classList.remove('hide')}
+function signout(){token=null;try{sessionStorage.removeItem('iitw_admin')}catch(e){}if(sbClient)sbClient.auth.signOut().catch(()=>{});$('#app').classList.add('hide');$('#login').classList.remove('hide')}
 $('#go').onclick=login;$('#pw').onkeydown=e=>{if(e.key==='Enter')login()};$('#out').onclick=signout;$('#refresh').onclick=load;$('#csv').onclick=csv;
+$('#forgot').onclick=()=>{if(!sbClient){$('#lerr').textContent='Password recovery could not load. Refresh the page and try again.';return}$('#recovery-email').value=$('#em').value;$('#login').classList.add('hide');$('#forgot-panel').classList.remove('hide');$('#forgot-message').textContent=''};
+$('#cancel-forgot').onclick=()=>{$('#forgot-panel').classList.add('hide');$('#login').classList.remove('hide')};
+$('#forgot-form').onsubmit=async e=>{e.preventDefault();const email=$('#recovery-email').value.trim(),b=e.submitter;b.disabled=true;$('#forgot-message').classList.remove('error');$('#forgot-message').textContent='Sending…';
+ try{const {error}=await sbClient.auth.resetPasswordForEmail(email,{redirectTo:ADMIN_REDIRECT});if(error)throw error;$('#forgot-message').textContent='If this email belongs to an account, a recovery link will be sent. Check your inbox and spam folder.'}
+ catch(err){$('#forgot-message').classList.add('error');$('#forgot-message').textContent='We could not send the recovery request. Please check your connection and try again.'}
+ finally{b.disabled=false}};
+$('#password-form').onsubmit=async e=>{e.preventDefault();const pass=$('#new-password').value,confirm=$('#confirm-password').value,b=e.submitter;$('#password-message').classList.remove('error');
+ if(pass.length<8){$('#password-message').classList.add('error');$('#password-message').textContent='Use a password with at least 8 characters.';return}
+ if(pass!==confirm){$('#password-message').classList.add('error');$('#password-message').textContent='The passwords do not match.';$('#confirm-password').focus();return}
+ if(!recoverySession||!sbClient){$('#password-message').classList.add('error');$('#password-message').textContent='This recovery session is unavailable. Request a new recovery email.';return}
+ b.disabled=true;$('#password-message').textContent='Saving…';try{const {error}=await sbClient.auth.updateUser({password:pass});if(error)throw error;const {data}=await sbClient.auth.getSession();recoverySession=data.session;if(recoverySession?.access_token){token=recoverySession.access_token;try{sessionStorage.setItem('iitw_admin',token)}catch(e){}}
+ $('#password-panel').classList.add('hide');$('#password-done').classList.remove('hide');$('#new-password').value='';$('#confirm-password').value=''}
+ catch(err){$('#password-message').classList.add('error');$('#password-message').textContent='Password update failed. Your recovery link may have expired; request a new one and try again.'}
+ finally{b.disabled=false}};
+$('#continue-admin').onclick=()=>{if(!recoverySession?.access_token){$('#password-done').classList.add('hide');$('#login').classList.remove('hide');$('#lerr').textContent='Please sign in with your new password.';return}$('#password-done').classList.add('hide');start()};
+if(sbClient)sbClient.auth.onAuthStateChange((event,session)=>{if(event==='PASSWORD_RECOVERY'&&session){recoverySession=session;$('#app').classList.add('hide');$('#login').classList.add('hide');$('#forgot-panel').classList.add('hide');$('#password-done').classList.add('hide');$('#password-panel').classList.remove('hide');$('#password-message').textContent='';$('#new-password').focus()}});
 start();
 </script></body></html>
