@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="dark">
+<title>Admin · Independence, in their words</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Caveat:wght@700&family=Inter:wght@400;600&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0e10;--bg2:#17171b;--ink:#f2ead7;--mute:#b9b2a2;--vio:#9b5cff;--teal:#3fb8af;--red:#ff4d4d;--yel:#ffc93c;--line:#34343b}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Inter,sans-serif;padding:24px 5vw 60px}
+h1{font:400 clamp(36px,7vw,72px)/1 Anton,Impact,sans-serif;text-transform:uppercase;margin:0 0 6px}h2{font:400 26px/1 Anton,Impact,sans-serif;text-transform:uppercase;margin:26px 0 8px}
+.kick{font:600 12px Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--yel)}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:1px solid var(--line);background:none;border-radius:99px;padding:8px 14px;min-height:40px}
+input,select,textarea{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px;width:100%}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:18px 0}.stat{border:1px solid var(--line);border-radius:10px;padding:12px;border-top:4px solid var(--c)}.stat b{font:400 40px/1 Anton;display:block;color:var(--c)}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:12px 0}.filters label{font-size:12px;color:var(--mute)}
+.item{border:1px solid var(--line);border-left:5px solid var(--c);border-radius:10px;padding:14px;margin:10px 0;background:var(--bg2)}
+.txt{font-size:28px;line-height:1.1;overflow-wrap:anywhere;white-space:pre-wrap;color:var(--tc,var(--ink))}
+.fs-handwritten{font-family:Caveat,cursive;font-weight:700}.fs-bold{font-family:'Archivo Black',Impact,sans-serif;font-size:22px}.fs-playful{font-family:'Permanent Marker',cursive;font-size:24px}.fs-minimal{font-family:Inter,sans-serif;font-size:20px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.pills span{border:1px solid var(--line);border-radius:99px;padding:2px 10px;font-size:12px;color:var(--mute)}.pills .sw{display:inline-flex;align-items:center;gap:6px}.pills .sw i{width:10px;height:10px;border-radius:50%;background:var(--tc)}
+.meta{font-size:13px;color:var(--mute);margin:6px 0 10px}.acts{display:flex;gap:8px;flex-wrap:wrap}
+.ok{border-color:var(--teal);color:var(--teal)}.no{border-color:var(--yel);color:var(--yel)}.del{border-color:var(--red);color:var(--red)}
+.login{max-width:380px}.login label{display:block;margin:10px 0 4px;font-size:13px;color:var(--mute)}.err{color:var(--red);min-height:22px;margin-top:8px}.hide{display:none!important}
+.agg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.agg section{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--bg2)}.agg h3{margin:0 0 8px;font-size:14px;color:var(--yel)}
+.row{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:13px;margin:5px 0}.bar{grid-column:1/3;height:5px;background:var(--line);border-radius:3px}.bar i{display:block;height:100%;background:var(--teal);border-radius:3px}
+.note{font-size:13px;color:var(--mute);background:rgba(255,255,255,.04);padding:10px 12px;border-radius:8px;margin:10px 0}
+</style></head><body>
+<span class="kick">Private</span><h1>Moderation</h1>
+<div id="login" class="login"><p style="color:var(--mute)">Sign in with your Supabase admin account.</p>
+<label for="em">Email</label><input id="em" type="email" autocomplete="username"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password">
+<p><button id="go" style="background:var(--yel);color:#0e0e10;font-weight:600">Sign in</button></p><div class="err" id="lerr"></div></div>
+<div id="app" class="hide"><div class="acts"><button id="refresh">Refresh</button><button id="csv">Export CSV (current filters)</button><button id="out">Sign out</button></div>
+<div class="stats" id="stats"></div>
+<div class="filters" id="filters"></div>
+<h2>Moderation queue</h2><div id="list"></div><div class="err" id="aerr" role="status"></div>
+<h2>Private overview</h2>
+<div class="note" id="aggnote"></div><div class="agg" id="agg"></div>
+<p class="note">These are descriptive counts of volunteered, self-selected submissions. They are not representative and not statistically significant. No qualitative themes are generated here; any theme coding you add should be labelled exploratory.</p></div>
+<script src="../supabase-config.js"></script>
+<script>
+const cfg=window.SUPABASE_CONFIG||{},$=s=>document.querySelector(s);
+const ok=cfg.url&&!/YOUR_/.test(cfg.url+cfg.anonKey);let token=null,rows=[];
+try{token=sessionStorage.getItem('iitw_admin')}catch(e){}
+const H=()=>({apikey:cfg.anonKey,Authorization:'Bearer '+token,'Content-Type':'application/json'});
+const REST=cfg.url+'/rest/v1/';
+const COL={'#F5E7CE':'Warm cream','#FFCA43':'Yellow','#FF5157':'Coral','#4BC3BB':'Teal','#B99AFF':'Lavender'};
+const F=[['status','Status',['pending','approved','rejected']],
+ ['age_group','Age group',['Under 18','18–29','30–44','45–59','60–69','70–79','80+','Prefer not to say']],
+ ['gender','Gender',['Woman','Man','Non-binary','Prefer not to say']],
+ ['relationship_to_care','Relationship to ageing & care',['I am 60 or older','I am a family member of an older adult','I am a caregiver or domestic support worker','I work in healthcare or senior care','None of the above','Not provided']],
+ ['support_relationship','Everyday support',['I receive support from others','I provide support to someone else','I both receive and provide support','I currently neither receive nor provide support','Prefer not to say']]];
+const TYPES=['Mobility and getting around','Household tasks and daily activities','Errands and appointments','Health and medication','Companionship and emotional support','Financial support','Decision-making and coordination','Other'];
+const flt={};
+function buildFilters(){const box=$('#filters');box.innerHTML='';F.forEach(([k,l,o])=>{const w=document.createElement('label');w.textContent=l;const s=document.createElement('select');
+ s.innerHTML='<option value="">All</option>';o.forEach(v=>{const e=document.createElement('option');e.value=v;e.textContent=v;s.appendChild(e)});s.onchange=()=>{flt[k]=s.value;render()};w.appendChild(s);box.appendChild(w)})}
+async function login(){
+ $('#lerr').textContent='';if(!ok)return $('#lerr').textContent='Add your Supabase URL and key in supabase-config.js first.';
+ const r=await fetch(cfg.url+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:cfg.anonKey,'Content-Type':'application/json'},body:JSON.stringify({email:$('#em').value,password:$('#pw').value})});
+ if(!r.ok)return $('#lerr').textContent='Sign-in failed.';
+ token=(await r.json()).access_token;try{sessionStorage.setItem('iitw_admin',token)}catch(e){}start();
+}
+async function start(){
+ if(!ok||!token)return;
+ const a=await fetch(REST+'rpc/is_admin',{method:'POST',headers:H(),body:'{}'});
+ if(!a.ok||(await a.json())!==true){signout();$('#lerr').textContent='This account is not authorised as an admin.';return}
+ $('#login').classList.add('hide');$('#app').classList.remove('hide');buildFilters();load();
+}
+async function load(){
+ const r=await fetch(REST+'community_submissions?select=*&order=created_at.desc&limit=2000',{headers:H()});
+ if(r.status===401){signout();return $('#lerr').textContent='Session expired. Please sign in again.'}
+ rows=await r.json();render();
+}
+const view=()=>rows.filter(x=>F.every(([k])=>!flt[k]||x[k]===flt[k]));
+function render(){
+ const c=s=>rows.filter(x=>x.status===s).length;
+ $('#stats').innerHTML='';[['Total',rows.length,'var(--ink)'],['Pending',c('pending'),'var(--yel)'],['Approved',c('approved'),'var(--teal)'],['Rejected',c('rejected'),'var(--red)']].forEach(([l,n,col])=>{const d=document.createElement('div');d.className='stat';d.style.setProperty('--c',col);const b=document.createElement('b');b.textContent=n;d.append(b,l);$('#stats').appendChild(d)});
+ const V=view(),L=$('#list');L.innerHTML='';
+ const col={pending:'var(--yel)',approved:'var(--teal)',rejected:'var(--red)'};
+ if(!V.length)L.textContent='No submissions match these filters.';
+ V.forEach(x=>{
+  const d=document.createElement('div');d.className='item';d.style.setProperty('--c',col[x.status]);
+  const t=document.createElement('div');t.className='txt fs-'+(x.font_style||'handwritten');t.style.setProperty('--tc',x.font_color||'#F5E7CE');t.textContent=x.response_text;
+  const p=document.createElement('div');p.className='pills';
+  const pill=(txt,cls)=>{const s=document.createElement('span');if(cls)s.className=cls;s.textContent=txt;p.appendChild(s);return s};
+  pill('Age: '+x.age_group);pill('Gender: '+x.gender);pill('Role: '+x.relationship_to_care);pill('Support: '+x.support_relationship);
+  pill('Types: '+((x.support_types||[]).join('; ')||'none given'));
+  const sw=pill('','sw');sw.style.setProperty('--tc',x.font_color||'#F5E7CE');sw.append(document.createElement('i'),(x.font_style||'handwritten')+' · '+(COL[x.font_color]||x.font_color));
+  const m=document.createElement('div');m.className='meta';m.textContent=x.status.toUpperCase()+' · submitted '+new Date(x.created_at).toLocaleString()+(x.approved_at?' · approved '+new Date(x.approved_at).toLocaleString():'');
+  const a=document.createElement('div');a.className='acts';
+  const B=(l,cls,fn)=>{const b=document.createElement('button');b.textContent=l;b.className=cls;b.onclick=fn;a.appendChild(b)};
+  if(x.status!=='approved')B('Approve','ok',()=>patch(x.id,{status:'approved'}));
+  if(x.status!=='rejected')B('Reject','no',()=>patch(x.id,{status:'rejected'}));
+  B('Edit','',()=>edit(x,d,t));B('Delete','del',()=>del(x));
+  d.append(t,p,m,a);L.appendChild(d)});
+ aggregate(V);
+}
+function aggregate(V){
+ const n=V.length,box=$('#agg');box.innerHTML='';
+ $('#aggnote').textContent='Based on '+n+' submission'+(n===1?'':'s')+' in the current filtered view (all statuses unless you filter by status). '+(n<30?'Small sample: treat as descriptive only.':'');
+ const section=(title,pairs,foot)=>{const s=document.createElement('section'),h=document.createElement('h3');h.textContent=title;s.appendChild(h);
+  pairs.forEach(([k,v])=>{const r=document.createElement('div');r.className='row';const a=document.createElement('span');a.textContent=k;const b=document.createElement('span');b.textContent=v+(n?' ('+Math.round(100*v/n)+'%)':'');const bar=document.createElement('div');bar.className='bar';const i=document.createElement('i');i.style.width=(n?100*v/n:0)+'%';bar.appendChild(i);r.append(a,b,bar);s.appendChild(r)});
+  if(foot){const f=document.createElement('div');f.className='note';f.textContent=foot;s.appendChild(f)}box.appendChild(s)};
+ F.filter(f=>f[0]!=='status').forEach(([k,l,o])=>section(l,o.map(v=>[v,V.filter(x=>x[k]===v).length])));
+ section('Type of support (multi-select)',TYPES.map(t=>[t,V.filter(x=>(x.support_types||[]).includes(t)).length]),'Percentages are of all submissions in view and can add up to more than 100%.');
+ section('Chosen typography',['handwritten','bold','playful','minimal'].map(s=>[s,V.filter(x=>x.font_style===s).length]));
+}
+async function patch(id,body){const r=await fetch(REST+'community_submissions?id=eq.'+id,{method:'PATCH',headers:{...H(),Prefer:'return=minimal'},body:JSON.stringify(body)});
+ $('#aerr').textContent=r.ok?'':'Update failed ('+r.status+'): '+await r.text();load()}
+function edit(x,d,t){const ta=document.createElement('textarea');ta.value=x.response_text;ta.maxLength=200;t.replaceWith(ta);
+ const s=document.createElement('button');s.textContent='Save edit';s.className='ok';s.onclick=()=>patch(x.id,{response_text:ta.value.replace(/<[^>]*>/g,' ').replace(/[<>]/g,'').replace(/\s+/g,' ').trim()});d.querySelector('.acts').prepend(s);ta.focus()}
+async function del(x){
+ const msg=x.status==='approved'?'This submission is PUBLIC on the wall. Delete it permanently? This cannot be undone.':'Delete this submission permanently?';
+ if(!confirm(msg))return;
+ const r=await fetch(REST+'community_submissions?id=eq.'+x.id,{method:'DELETE',headers:{...H(),Prefer:'return=minimal'}});
+ $('#aerr').textContent=r.ok?'':'Delete failed ('+r.status+')';load()}
+function csv(){
+ const cols=['id','status','created_at','approved_at','response_text','age_group','gender','relationship_to_care','support_relationship','support_types','font_style','font_color','respondent_type'];
+ const cell=v=>{let s=Array.isArray(v)?v.join('; '):(v==null?'':String(v));if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};
+ const out='\ufeff'+[cols.join(',')].concat(view().map(x=>cols.map(c=>cell(x[c])).join(','))).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out],{type:'text/csv;charset=utf-8'}));a.download='community-submissions-'+new Date().toISOString().slice(0,10)+'.csv';document.body.appendChild(a);a.click();a.remove();
+}
+function signout(){token=null;try{sessionStorage.removeItem('iitw_admin')}catch(e){}$('#app').classList.add('hide');$('#login').classList.remove('hide')}
+$('#go').onclick=login;$('#pw').onkeydown=e=>{if(e.key==='Enter')login()};$('#out').onclick=signout;$('#refresh').onclick=load;$('#csv').onclick=csv;
+start();
+</script></body></html>
