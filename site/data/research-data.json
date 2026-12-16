@@ -1,0 +1,4161 @@
+{
+ "meta": {
+  "note": "All counts derived from interview transcripts (n=10) and survey (n=81). Interview excerpts coded by the researcher; survey Q15/Q16 open text keyword-coded. Quotes verbatim.",
+  "groups": {
+   "senior": "Senior citizens",
+   "family": "Adult children / family",
+   "care": "Caregivers & professionals"
+  }
+ },
+ "participants": [
+  {
+   "participant_id": "I01",
+   "respondent_group": "senior",
+   "source_type": "interview",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data"
+  },
+  {
+   "participant_id": "I04",
+   "respondent_group": "senior",
+   "source_type": "interview",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data"
+  },
+  {
+   "participant_id": "I05",
+   "respondent_group": "senior",
+   "source_type": "interview",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data"
+  },
+  {
+   "participant_id": "I06",
+   "respondent_group": "senior",
+   "source_type": "interview",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data"
+  },
+  {
+   "participant_id": "I10",
+   "respondent_group": "senior",
+   "source_type": "interview",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data"
+  },
+  {
+   "participant_id": "I02",
+   "respondent_group": "family",
+   "source_type": "interview",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data"
+  },
+  {
+   "participant_id": "I03",
+   "respondent_group": "family",
+   "source_type": "interview",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data"
+  },
+  {
+   "participant_id": "I07",
+   "respondent_group": "family",
+   "source_type": "interview",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data"
+  },
+  {
+   "participant_id": "I08",
+   "respondent_group": "family",
+   "source_type": "interview",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data"
+  },
+  {
+   "participant_id": "I09",
+   "respondent_group": "family",
+   "source_type": "interview",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data"
+  },
+  {
+   "participant_id": "S01",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S02",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Completely independently"
+  },
+  {
+   "participant_id": "S03",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S04",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S05",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs full-time assistance"
+  },
+  {
+   "participant_id": "S06",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S07",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S08",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S09",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S10",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S11",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S12",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Completely independently"
+  },
+  {
+   "participant_id": "S13",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S14",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S15",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Completely independently"
+  },
+  {
+   "participant_id": "S16",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S17",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S18",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S19",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S20",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Completely independently"
+  },
+  {
+   "participant_id": "S21",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S22",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S23",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S24",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S25",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S26",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S27",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Completely independently"
+  },
+  {
+   "participant_id": "S28",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs full-time assistance"
+  },
+  {
+   "participant_id": "S29",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S30",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Completely independently"
+  },
+  {
+   "participant_id": "S31",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S32",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S33",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S34",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S35",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S36",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S37",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S38",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S39",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S40",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S41",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S42",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S43",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S44",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S45",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Completely independently"
+  },
+  {
+   "participant_id": "S46",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S47",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Completely independently"
+  },
+  {
+   "participant_id": "S48",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S49",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S50",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S51",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S52",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S53",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Completely independently"
+  },
+  {
+   "participant_id": "S54",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S55",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S56",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S57",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S58",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S59",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Completely independently"
+  },
+  {
+   "participant_id": "S60",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S61",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S62",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S63",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S64",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S65",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Completely independently"
+  },
+  {
+   "participant_id": "S66",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S67",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S68",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S69",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S70",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S71",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Completely independently"
+  },
+  {
+   "participant_id": "S72",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S73",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S74",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Completely independently"
+  },
+  {
+   "participant_id": "S75",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S76",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Completely independently"
+  },
+  {
+   "participant_id": "S77",
+   "respondent_group": "senior",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S78",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Mostly independently"
+  },
+  {
+   "participant_id": "S79",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  },
+  {
+   "participant_id": "S80",
+   "respondent_group": "care",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs regular help"
+  },
+  {
+   "participant_id": "S81",
+   "respondent_group": "family",
+   "source_type": "survey",
+   "age_band": null,
+   "location": null,
+   "consent_status": "not recorded in source data",
+   "assistance_level_q4": "Needs occasional help"
+  }
+ ],
+ "responses": [
+  {
+   "response_id": "R-I01-01",
+   "participant_id": "I01",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "I'm proud of the fact that I can manage on my own.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "doit"
+   ]
+  },
+  {
+   "response_id": "R-I01-02",
+   "participant_id": "I01",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "I do my banking, my insurance, whatever I have to handle, I do that.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "doit"
+   ]
+  },
+  {
+   "response_id": "R-I01-03",
+   "participant_id": "I01",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "Because it's like my life, my space, my time.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "freedom"
+   ]
+  },
+  {
+   "response_id": "R-I01-04",
+   "participant_id": "I01",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "And the biggest thing is financial independence.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "fin"
+   ]
+  },
+  {
+   "response_id": "R-I01-05",
+   "participant_id": "I01",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "You can travel with your own money without depending on your children.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "fin",
+    "nodepend"
+   ]
+  },
+  {
+   "response_id": "R-I01-06",
+   "participant_id": "I01",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "don't blame your children for everything. They have their own lives.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "nodepend"
+   ]
+  },
+  {
+   "response_id": "R-I01-07",
+   "participant_id": "I01",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "in your private life if somebody wants to intrude, wants to interfere, that is intrusion, I will say.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "autonomy",
+    "askhelp"
+   ]
+  },
+  {
+   "response_id": "R-I01-08",
+   "participant_id": "I01",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "if somebody is supportive and somebody is coming to help, it's fine.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "askhelp"
+   ]
+  },
+  {
+   "response_id": "R-I01-09",
+   "participant_id": "I01",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "Staying alone is not easy, but still, if you have your family around",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "fam",
+    "companion",
+    "rely"
+   ]
+  },
+  {
+   "response_id": "R-I01-10",
+   "participant_id": "I01",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "What they need most is, they need that somebody should sit with them, they should share their sorrows, their joys.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-I01-11",
+   "participant_id": "I01",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "don't lose your self-respect and individuality.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "dignity"
+   ]
+  },
+  {
+   "response_id": "R-I01-12",
+   "participant_id": "I01",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "trust is very important.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "trust"
+   ]
+  },
+  {
+   "response_id": "R-I01-13",
+   "participant_id": "I01",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "it is my duty to keep myself fit",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "health",
+    "nodepend"
+   ]
+  },
+  {
+   "response_id": "R-I02-14",
+   "participant_id": "I02",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "because they don't want me and my brother to stress about them so much.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "nodepend",
+    "freedom"
+   ]
+  },
+  {
+   "response_id": "R-I02-15",
+   "participant_id": "I02",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "They worry about being... loneliness.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-I02-16",
+   "participant_id": "I02",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "it's always an issue when they stay alone",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "safety"
+   ]
+  },
+  {
+   "response_id": "R-I03-17",
+   "participant_id": "I03",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "she prefers independence to live independently in her own way, do things the way she wants to do things.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "freedom"
+   ]
+  },
+  {
+   "response_id": "R-I03-18",
+   "participant_id": "I03",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "she still prefers to live independently and not bother me or my family much.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "nodepend"
+   ]
+  },
+  {
+   "response_id": "R-I03-19",
+   "participant_id": "I03",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "She doesn't like, you know, any physical help or anything.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "freedom"
+   ]
+  },
+  {
+   "response_id": "R-I03-20",
+   "participant_id": "I03",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "she is quite a private person, so she'll not go and disturb the neighbors very easily",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "freedom",
+    "safety"
+   ]
+  },
+  {
+   "response_id": "R-I03-21",
+   "participant_id": "I03",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "the only worry is living alone if something happens at night",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "safety"
+   ]
+  },
+  {
+   "response_id": "R-I03-22",
+   "participant_id": "I03",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "Health is number one, number two, number three!",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "health"
+   ]
+  },
+  {
+   "response_id": "R-I03-23",
+   "participant_id": "I03",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "the less dependent you are, the better it is for everybody.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "nodepend",
+    "doit"
+   ]
+  },
+  {
+   "response_id": "R-I03-24",
+   "participant_id": "I03",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "They need somebody to talk to, because isolation starts after a particular age, right?",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-I03-25",
+   "participant_id": "I03",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "I will have something to look forward to",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-I03-26",
+   "participant_id": "I03",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "some set of community gatherings where they can go and spend a few hours in a day",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-I04-27",
+   "participant_id": "I04",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "So independence in the sense like you be with everybody and live a good life.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "doit",
+    "dignity"
+   ]
+  },
+  {
+   "response_id": "R-I04-28",
+   "participant_id": "I04",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "Relying on yourself and making it, not relying. You need help in case you get stuck up, you go and ask people how I can do",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "doit",
+    "askhelp"
+   ]
+  },
+  {
+   "response_id": "R-I04-29",
+   "participant_id": "I04",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "I don't expect anything from him",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "nodepend"
+   ]
+  },
+  {
+   "response_id": "R-I04-30",
+   "participant_id": "I04",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "you give respect, you take respect.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "dignity"
+   ]
+  },
+  {
+   "response_id": "R-I04-31",
+   "participant_id": "I04",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "Peace and understanding in the family is the biggest thing",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "fam"
+   ]
+  },
+  {
+   "response_id": "R-I04-32",
+   "participant_id": "I04",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "you have to be prayerful.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "spirit"
+   ]
+  },
+  {
+   "response_id": "R-I04-33",
+   "participant_id": "I04",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "Exercising will must.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "physical"
+   ]
+  },
+  {
+   "response_id": "R-I05-34",
+   "participant_id": "I05",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "Only family members help us.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "rely"
+   ]
+  },
+  {
+   "response_id": "R-I05-35",
+   "participant_id": "I05",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "Now I cannot manage everything because of my poor health and my advanced age.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "health",
+    "doit"
+   ]
+  },
+  {
+   "response_id": "R-I05-36",
+   "participant_id": "I05",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "If your health condition is good, you can enjoy your life.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "health"
+   ]
+  },
+  {
+   "response_id": "R-I05-37",
+   "participant_id": "I05",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "I feel like I am almost like a handicapped person.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "health",
+    "dignity"
+   ]
+  },
+  {
+   "response_id": "R-I06-38",
+   "participant_id": "I06",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "I need support of my wife and she gives me support whenever I required.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "rely",
+    "askhelp"
+   ]
+  },
+  {
+   "response_id": "R-I06-39",
+   "participant_id": "I06",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "whenever it is necessary I take advantage",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "askhelp"
+   ]
+  },
+  {
+   "response_id": "R-I06-40",
+   "participant_id": "I06",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "I don't want to sit myself idle.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-I06-41",
+   "participant_id": "I06",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "That is the only source where I can balance myself.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "spirit"
+   ]
+  },
+  {
+   "response_id": "R-I06-42",
+   "participant_id": "I06",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "I don't think I have grown older.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "health",
+    "dignity"
+   ]
+  },
+  {
+   "response_id": "R-I07-43",
+   "participant_id": "I07",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "she won't have the freedom that she has to do what she wants the way she wants.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "freedom"
+   ]
+  },
+  {
+   "response_id": "R-I07-44",
+   "participant_id": "I07",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "So she still insists that she would want to do all these things by herself.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "freedom",
+    "safety"
+   ]
+  },
+  {
+   "response_id": "R-I07-45",
+   "participant_id": "I07",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "Yes, there has been emergencies couple of times where she has fallen",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "safety"
+   ]
+  },
+  {
+   "response_id": "R-I08-46",
+   "participant_id": "I08",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "It's more about his safety than him being comfortable, that worries me",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "freedom",
+    "safety"
+   ]
+  },
+  {
+   "response_id": "R-I08-47",
+   "participant_id": "I08",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "that's when you feel helpless",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "safety"
+   ]
+  },
+  {
+   "response_id": "R-I09-48",
+   "participant_id": "I09",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "she likes to do, ask no one for help and do it",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "freedom",
+    "askhelp"
+   ]
+  },
+  {
+   "response_id": "R-I09-49",
+   "participant_id": "I09",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "She would always find a way to get like, like scare them away.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "freedom",
+    "askhelp"
+   ]
+  },
+  {
+   "response_id": "R-I09-50",
+   "participant_id": "I09",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "there's just an extra pair of eyes, which is there to help her",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "autonomy",
+    "askhelp"
+   ]
+  },
+  {
+   "response_id": "R-I09-51",
+   "participant_id": "I09",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "there's no one that she can speak very freely",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-I10-52",
+   "participant_id": "I10",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "Independent is, according to me, is taking your own decision, and you also manage yourself financially, emotionally.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "doit",
+    "fin",
+    "freedom"
+   ]
+  },
+  {
+   "response_id": "R-I10-53",
+   "participant_id": "I10",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "you don't have to give any concession to me that I'm a senior citizen.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "dignity",
+    "autonomy"
+   ]
+  },
+  {
+   "response_id": "R-I10-54",
+   "participant_id": "I10",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "I can independently drive, but then my wife or daughter says, no, don't.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "autonomy",
+    "dignity"
+   ]
+  },
+  {
+   "response_id": "R-I10-55",
+   "participant_id": "I10",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "So I find retirement will be very painful for me.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "purpose",
+    "doit"
+   ]
+  },
+  {
+   "response_id": "R-I10-56",
+   "participant_id": "I10",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "age is relatively mental rather than physical in my mind.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "health",
+    "dignity"
+   ]
+  },
+  {
+   "response_id": "R-I10-57",
+   "participant_id": "I10",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "First I will ask my daughter.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "rely"
+   ]
+  },
+  {
+   "response_id": "R-I10-58",
+   "participant_id": "I10",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "I'll always seek from either my close relatives",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "askhelp",
+    "rely"
+   ]
+  },
+  {
+   "response_id": "R-I10-59",
+   "participant_id": "I10",
+   "source_type": "interview",
+   "question_id": "interview",
+   "original_response": "I try to get out for some morning walk.",
+   "response_type": "interview excerpt",
+   "relevant_concept_ids": [
+    "physical"
+   ]
+  },
+  {
+   "response_id": "R-S01-Q7",
+   "participant_id": "S01",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Companionship, Family interaction",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "companion",
+    "fam"
+   ]
+  },
+  {
+   "response_id": "R-S02-Q7",
+   "participant_id": "S02",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Family interaction, Hobbies and recreation, Sense of purpose, Ability to travel",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "fam",
+    "purpose",
+    "travel",
+    "hobby"
+   ]
+  },
+  {
+   "response_id": "R-S03-Q7",
+   "participant_id": "S03",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Hobbies and recreation, Sense of purpose, Physical activity, Financial security",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "purpose",
+    "physical",
+    "fin",
+    "hobby"
+   ]
+  },
+  {
+   "response_id": "R-S04-Q7",
+   "participant_id": "S04",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Family interaction, Hobbies and recreation, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "fam",
+    "purpose",
+    "hobby"
+   ]
+  },
+  {
+   "response_id": "R-S05-Q7",
+   "participant_id": "S05",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Sense of purpose, Physical activity",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "purpose",
+    "physical"
+   ]
+  },
+  {
+   "response_id": "R-S06-Q7",
+   "participant_id": "S06",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Sense of purpose, Social/community participation, Physical activity",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "purpose",
+    "physical",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S07-Q7",
+   "participant_id": "S07",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Companionship, Hobbies and recreation",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "companion",
+    "hobby"
+   ]
+  },
+  {
+   "response_id": "R-S08-Q7",
+   "participant_id": "S08",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Family interaction, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "fam",
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S09-Q7",
+   "participant_id": "S09",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Companionship",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S10-Q7",
+   "participant_id": "S10",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Companionship",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S11-Q7",
+   "participant_id": "S11",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Family interaction",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "fam"
+   ]
+  },
+  {
+   "response_id": "R-S12-Q7",
+   "participant_id": "S12",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Financial security",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "fin"
+   ]
+  },
+  {
+   "response_id": "R-S13-Q7",
+   "participant_id": "S13",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Hobbies and recreation",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "hobby"
+   ]
+  },
+  {
+   "response_id": "R-S14-Q7",
+   "participant_id": "S14",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S15-Q7",
+   "participant_id": "S15",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Financial security",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "fin"
+   ]
+  },
+  {
+   "response_id": "R-S16-Q7",
+   "participant_id": "S16",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Hobbies and recreation, Sense of purpose, Ability to travel",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "purpose",
+    "travel",
+    "hobby"
+   ]
+  },
+  {
+   "response_id": "R-S17-Q7",
+   "participant_id": "S17",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Family interaction, Physical activity, Financial security",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "fam",
+    "physical",
+    "fin"
+   ]
+  },
+  {
+   "response_id": "R-S18-Q7",
+   "participant_id": "S18",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Family interaction, Sense of purpose, Social/community participation, Physical activity",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "fam",
+    "purpose",
+    "physical",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S19-Q7",
+   "participant_id": "S19",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Hobbies and recreation, Physical activity",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "physical",
+    "hobby"
+   ]
+  },
+  {
+   "response_id": "R-S20-Q7",
+   "participant_id": "S20",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Social/community participation",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S21-Q7",
+   "participant_id": "S21",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Sense of purpose, Social/community participation, Physical activity, Financial security",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "purpose",
+    "physical",
+    "fin",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S22-Q7",
+   "participant_id": "S22",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Sense of purpose, Ability to travel, Financial security",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "purpose",
+    "travel",
+    "fin"
+   ]
+  },
+  {
+   "response_id": "R-S23-Q7",
+   "participant_id": "S23",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Family interaction, Hobbies and recreation, Sense of purpose, Social/community participation, Ability to travel, Financial security",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "fam",
+    "purpose",
+    "travel",
+    "fin",
+    "hobby",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S24-Q7",
+   "participant_id": "S24",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Family interaction, Hobbies and recreation, Sense of purpose, Social/community participation",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "fam",
+    "purpose",
+    "hobby",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S25-Q7",
+   "participant_id": "S25",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Family interaction, Sense of purpose, Social/community participation, Ability to travel",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "fam",
+    "purpose",
+    "travel",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S26-Q7",
+   "participant_id": "S26",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Companionship, Hobbies and recreation, Sense of purpose, Social/community participation, Ability to travel, Physical activity",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "companion",
+    "purpose",
+    "travel",
+    "physical",
+    "hobby",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S27-Q7",
+   "participant_id": "S27",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Family interaction, Sense of purpose, Social/community participation",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "fam",
+    "purpose",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S28-Q7",
+   "participant_id": "S28",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Hobbies and recreation, Sense of purpose, Social/community participation, Ability to travel",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "purpose",
+    "travel",
+    "hobby",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S29-Q7",
+   "participant_id": "S29",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Family interaction, Sense of purpose, Ability to travel, Financial security",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "fam",
+    "purpose",
+    "travel",
+    "fin"
+   ]
+  },
+  {
+   "response_id": "R-S30-Q7",
+   "participant_id": "S30",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Hobbies and recreation, Social/community participation, Financial security",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "fin",
+    "hobby",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S31-Q7",
+   "participant_id": "S31",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Family interaction, Hobbies and recreation, Social/community participation, Financial security",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "fam",
+    "fin",
+    "hobby",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S32-Q7",
+   "participant_id": "S32",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Sense of purpose, Ability to travel",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "purpose",
+    "travel"
+   ]
+  },
+  {
+   "response_id": "R-S33-Q7",
+   "participant_id": "S33",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep"
+   ]
+  },
+  {
+   "response_id": "R-S34-Q7",
+   "participant_id": "S34",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Physical activity",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "physical"
+   ]
+  },
+  {
+   "response_id": "R-S35-Q7",
+   "participant_id": "S35",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Hobbies and recreation, Sense of purpose, Physical activity",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "purpose",
+    "physical",
+    "hobby"
+   ]
+  },
+  {
+   "response_id": "R-S36-Q7",
+   "participant_id": "S36",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Family interaction",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "fam"
+   ]
+  },
+  {
+   "response_id": "R-S37-Q7",
+   "participant_id": "S37",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Hobbies and recreation, Financial security",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "fin",
+    "hobby"
+   ]
+  },
+  {
+   "response_id": "R-S38-Q7",
+   "participant_id": "S38",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Hobbies and recreation, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "purpose",
+    "hobby"
+   ]
+  },
+  {
+   "response_id": "R-S39-Q7",
+   "participant_id": "S39",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Ability to travel",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "travel"
+   ]
+  },
+  {
+   "response_id": "R-S40-Q7",
+   "participant_id": "S40",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep"
+   ]
+  },
+  {
+   "response_id": "R-S41-Q7",
+   "participant_id": "S41",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep"
+   ]
+  },
+  {
+   "response_id": "R-S42-Q7",
+   "participant_id": "S42",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Family interaction, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "fam",
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S43-Q7",
+   "participant_id": "S43",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Family interaction, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "fam",
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S44-Q7",
+   "participant_id": "S44",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Family interaction",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "fam"
+   ]
+  },
+  {
+   "response_id": "R-S45-Q7",
+   "participant_id": "S45",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Financial security",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "fin"
+   ]
+  },
+  {
+   "response_id": "R-S46-Q7",
+   "participant_id": "S46",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S47-Q7",
+   "participant_id": "S47",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Companionship",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S48-Q7",
+   "participant_id": "S48",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Family interaction",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "fam"
+   ]
+  },
+  {
+   "response_id": "R-S49-Q7",
+   "participant_id": "S49",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Family interaction, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "fam",
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S50-Q7",
+   "participant_id": "S50",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Ability to travel, Physical activity",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "travel",
+    "physical"
+   ]
+  },
+  {
+   "response_id": "R-S51-Q7",
+   "participant_id": "S51",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Family interaction",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "fam"
+   ]
+  },
+  {
+   "response_id": "R-S52-Q7",
+   "participant_id": "S52",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S53-Q7",
+   "participant_id": "S53",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Family interaction",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "fam"
+   ]
+  },
+  {
+   "response_id": "R-S54-Q7",
+   "participant_id": "S54",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Family interaction",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "fam"
+   ]
+  },
+  {
+   "response_id": "R-S55-Q7",
+   "participant_id": "S55",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S56-Q7",
+   "participant_id": "S56",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Family interaction",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "fam"
+   ]
+  },
+  {
+   "response_id": "R-S57-Q7",
+   "participant_id": "S57",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Ability to travel, Physical activity",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "travel",
+    "physical"
+   ]
+  },
+  {
+   "response_id": "R-S58-Q7",
+   "participant_id": "S58",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Ability to travel, Physical activity",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "travel",
+    "physical"
+   ]
+  },
+  {
+   "response_id": "R-S59-Q7",
+   "participant_id": "S59",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Companionship",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S60-Q7",
+   "participant_id": "S60",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Companionship",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S61-Q7",
+   "participant_id": "S61",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Ability to travel, Physical activity",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "travel",
+    "physical"
+   ]
+  },
+  {
+   "response_id": "R-S62-Q7",
+   "participant_id": "S62",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Ability to travel, Physical activity",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "travel",
+    "physical"
+   ]
+  },
+  {
+   "response_id": "R-S63-Q7",
+   "participant_id": "S63",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Ability to travel, Physical activity",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "travel",
+    "physical"
+   ]
+  },
+  {
+   "response_id": "R-S64-Q7",
+   "participant_id": "S64",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S65-Q7",
+   "participant_id": "S65",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Companionship",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S66-Q7",
+   "participant_id": "S66",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Hobbies and recreation, Social/community participation",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "hobby",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S67-Q7",
+   "participant_id": "S67",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Hobbies and recreation, Social/community participation",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "hobby",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S68-Q7",
+   "participant_id": "S68",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Hobbies and recreation, Social/community participation",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "hobby",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S69-Q7",
+   "participant_id": "S69",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S70-Q7",
+   "participant_id": "S70",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Family interaction",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "fam"
+   ]
+  },
+  {
+   "response_id": "R-S71-Q7",
+   "participant_id": "S71",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S72-Q7",
+   "participant_id": "S72",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Family interaction, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "fam",
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S73-Q7",
+   "participant_id": "S73",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Companionship",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S74-Q7",
+   "participant_id": "S74",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S75-Q7",
+   "participant_id": "S75",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Hobbies and recreation, Social/community participation",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "hobby",
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S76-Q7",
+   "participant_id": "S76",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Companionship",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S77-Q7",
+   "participant_id": "S77",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Companionship",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S78-Q7",
+   "participant_id": "S78",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Companionship, Family interaction",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "companion",
+    "fam"
+   ]
+  },
+  {
+   "response_id": "R-S79-Q7",
+   "participant_id": "S79",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Sense of purpose",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S80-Q7",
+   "participant_id": "S80",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Financial security",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "fin"
+   ]
+  },
+  {
+   "response_id": "R-S81-Q7",
+   "participant_id": "S81",
+   "source_type": "survey",
+   "question_id": "Q7",
+   "original_response": "Independence, Companionship",
+   "response_type": "multi-select",
+   "relevant_concept_ids": [
+    "indep",
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S01-Q15",
+   "participant_id": "S01",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "everything is expensive",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "cost"
+   ]
+  },
+  {
+   "response_id": "R-S04-Q15",
+   "participant_id": "S04",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Trusting people who take care of us and skills",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "trust"
+   ]
+  },
+  {
+   "response_id": "R-S05-Q15",
+   "participant_id": "S05",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "emergency skilled nurses",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "safety"
+   ]
+  },
+  {
+   "response_id": "R-S06-Q15",
+   "participant_id": "S06",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Families do not have a reliable way to check whether their elderly parents are safe.",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "trust",
+    "safety"
+   ]
+  },
+  {
+   "response_id": "R-S07-Q15",
+   "participant_id": "S07",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Isolation after death of partner",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S08-Q15",
+   "participant_id": "S08",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Seniors need more social activities and things to look forward to",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S09-Q15",
+   "participant_id": "S09",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "I don't know what senior-care services are actually available",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "aware"
+   ]
+  },
+  {
+   "response_id": "R-S11-Q15",
+   "participant_id": "S11",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Doctors take care of the big things, but what about the small things I face every day? Who do I call, what should I do, and when should I worry? These little needs are easy to ignore, but for me, they are part of getting better too",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "daily"
+   ]
+  },
+  {
+   "response_id": "R-S13-Q15",
+   "participant_id": "S13",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "My son arranged a caregiver for me, but I don’t really know how much I can trust him. Some days he takes good care of me, and other days I feel like he is only here because he has to be.",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "trust"
+   ]
+  },
+  {
+   "response_id": "R-S15-Q15",
+   "participant_id": "S15",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Good care is too expensive.",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "cost"
+   ]
+  },
+  {
+   "response_id": "R-S18-Q15",
+   "participant_id": "S18",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Difficulty getting help with everyday household activities.",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "daily"
+   ]
+  },
+  {
+   "response_id": "R-S20-Q15",
+   "participant_id": "S20",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Difficulty dealing with paperwork, banking, and official processes.",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "daily"
+   ]
+  },
+  {
+   "response_id": "R-S23-Q15",
+   "participant_id": "S23",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Few affordable options for daytime senior-care and activity centres",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "cost"
+   ]
+  },
+  {
+   "response_id": "R-S26-Q15",
+   "participant_id": "S26",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Lack of affordable physiotherapy and rehabilitation services",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "cost"
+   ]
+  },
+  {
+   "response_id": "R-S29-Q15",
+   "participant_id": "S29",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Difficulty finding trustworthy caregivers",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "trust"
+   ]
+  },
+  {
+   "response_id": "R-S30-Q15",
+   "participant_id": "S30",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Quick emergency assistance at home.",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "safety"
+   ]
+  },
+  {
+   "response_id": "R-S31-Q15",
+   "participant_id": "S31",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Support with everyday household activitie",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "daily"
+   ]
+  },
+  {
+   "response_id": "R-S34-Q15",
+   "participant_id": "S34",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Mental health and emotional support",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S37-Q15",
+   "participant_id": "S37",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Help with banking, paperwork, and digital services",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "daily"
+   ]
+  },
+  {
+   "response_id": "R-S40-Q15",
+   "participant_id": "S40",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "A senior's independence is often not considered enough",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "autonomy"
+   ]
+  },
+  {
+   "response_id": "R-S42-Q15",
+   "participant_id": "S42",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "dont have enough social life after retirement",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S43-Q15",
+   "participant_id": "S43",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "there isnt one clear place to go when you need help",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "aware"
+   ]
+  },
+  {
+   "response_id": "R-S44-Q15",
+   "participant_id": "S44",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "day to day support is missing",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "daily"
+   ]
+  },
+  {
+   "response_id": "R-S45-Q15",
+   "participant_id": "S45",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "people dont know what senior care services are even available",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "aware"
+   ]
+  },
+  {
+   "response_id": "R-S46-Q15",
+   "participant_id": "S46",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "dont have enough social life after retirement",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S47-Q15",
+   "participant_id": "S47",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "senior care is not very simple to understand",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "aware"
+   ]
+  },
+  {
+   "response_id": "R-S48-Q15",
+   "participant_id": "S48",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "in an emergency getting someone there quickly",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "safety"
+   ]
+  },
+  {
+   "response_id": "R-S49-Q15",
+   "participant_id": "S49",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "My parents can manage most things but small everyday things become difficult and there is no proper support",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "daily"
+   ]
+  },
+  {
+   "response_id": "R-S50-Q15",
+   "participant_id": "S50",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "maybe services do exist but finding the right one is difficult",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "aware"
+   ]
+  },
+  {
+   "response_id": "R-S51-Q15",
+   "participant_id": "S51",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "its very expensive and insaurance ka also u cant trust",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "trust",
+    "cost"
+   ]
+  },
+  {
+   "response_id": "R-S55-Q15",
+   "participant_id": "S55",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "had to keep a caregiver for 2 months and trusting a stranger inside the house is big concern",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "trust"
+   ]
+  },
+  {
+   "response_id": "R-S56-Q15",
+   "participant_id": "S56",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "trust is hard when u have to trust them with ur parents life",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "trust"
+   ]
+  },
+  {
+   "response_id": "R-S58-Q15",
+   "participant_id": "S58",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "trusting a stranger inside the house is a big concern",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "trust"
+   ]
+  },
+  {
+   "response_id": "R-S59-Q15",
+   "participant_id": "S59",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "loneliness is a big problem",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S60-Q15",
+   "participant_id": "S60",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "emergency is hard to handle",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "safety"
+   ]
+  },
+  {
+   "response_id": "R-S61-Q15",
+   "participant_id": "S61",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "just day to day support isa little missing",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "daily"
+   ]
+  },
+  {
+   "response_id": "R-S62-Q15",
+   "participant_id": "S62",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "too many services and ads everwhere but don’t know which is authentic",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "trust",
+    "aware"
+   ]
+  },
+  {
+   "response_id": "R-S63-Q15",
+   "participant_id": "S63",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "everyday then and banking and digital thing",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "daily"
+   ]
+  },
+  {
+   "response_id": "R-S66-Q15",
+   "participant_id": "S66",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "isolation",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S67-Q15",
+   "participant_id": "S67",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "after retirement there is very less thing for me to do and as someone who loves working I don’t know what to do anymore to pass time",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "purpose"
+   ]
+  },
+  {
+   "response_id": "R-S68-Q15",
+   "participant_id": "S68",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "care is there but it is too costly for many families",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "cost"
+   ]
+  },
+  {
+   "response_id": "R-S69-Q15",
+   "participant_id": "S69",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "everything is ver expensive",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "cost"
+   ]
+  },
+  {
+   "response_id": "R-S70-Q15",
+   "participant_id": "S70",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "I am very scared abt maybe emergency situation especially at night",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "safety"
+   ]
+  },
+  {
+   "response_id": "R-S71-Q15",
+   "participant_id": "S71",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "trusting a stranger inside the house is a big concern",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "trust"
+   ]
+  },
+  {
+   "response_id": "R-S73-Q15",
+   "participant_id": "S73",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "less socialising opportunity",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "social"
+   ]
+  },
+  {
+   "response_id": "R-S74-Q15",
+   "participant_id": "S74",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "I think services are there but they r to expensive",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "cost"
+   ]
+  },
+  {
+   "response_id": "R-S75-Q15",
+   "participant_id": "S75",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "maybe help with fiannce management and banking",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "daily"
+   ]
+  },
+  {
+   "response_id": "R-S77-Q15",
+   "participant_id": "S77",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Loneliness is a very big issue",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S78-Q15",
+   "participant_id": "S78",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Caregivers are not always reliable",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "trust"
+   ]
+  },
+  {
+   "response_id": "R-S79-Q15",
+   "participant_id": "S79",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Lack of emotional support for older people",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "companion"
+   ]
+  },
+  {
+   "response_id": "R-S80-Q15",
+   "participant_id": "S80",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "Care should not only start when there is a medical emergency",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "safety"
+   ]
+  },
+  {
+   "response_id": "R-S81-Q15",
+   "participant_id": "S81",
+   "source_type": "survey",
+   "question_id": "Q15",
+   "original_response": "day to day support id not there or not enouth",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "daily"
+   ]
+  },
+  {
+   "response_id": "R-S11-Q16",
+   "participant_id": "S11",
+   "source_type": "survey",
+   "question_id": "Q16",
+   "original_response": "A caregiver or someone who can come only when i need him/her to come. Not a regular one you know",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "autonomy",
+    "askhelp"
+   ]
+  },
+  {
+   "response_id": "R-S66-Q16",
+   "participant_id": "S66",
+   "source_type": "survey",
+   "question_id": "Q16",
+   "original_response": "support which helps me but still keeps me independent",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "autonomy"
+   ]
+  },
+  {
+   "response_id": "R-S71-Q16",
+   "participant_id": "S71",
+   "source_type": "survey",
+   "question_id": "Q16",
+   "original_response": "someone who can help but not make them feel helpless",
+   "response_type": "open text",
+   "relevant_concept_ids": [
+    "autonomy"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "concept_id": "doit",
+   "display_word": "Doing it yourself",
+   "theme_id": "T1",
+   "interpretation": "Managing life through your own effort and decisions.",
+   "participant_count": 5,
+   "response_count": 8,
+   "related_concept_ids": [
+    "askhelp",
+    "fin",
+    "health",
+    "purpose"
+   ],
+   "supporting_response_ids": [
+    "R-I01-01",
+    "R-I01-02",
+    "R-I03-23",
+    "R-I04-27",
+    "R-I04-28",
+    "R-I05-35",
+    "R-I10-52",
+    "R-I10-55"
+   ]
+  },
+  {
+   "concept_id": "fin",
+   "display_word": "Financial security",
+   "theme_id": "T1",
+   "interpretation": "Money as the base of independence (interview) and a factor in a good life (survey Q7).",
+   "participant_count": 15,
+   "response_count": 16,
+   "related_concept_ids": [
+    "doit",
+    "nodepend"
+   ],
+   "supporting_response_ids": [
+    "R-I01-04",
+    "R-I01-05",
+    "R-I10-52",
+    "R-S03-Q7",
+    "R-S12-Q7",
+    "R-S15-Q7",
+    "R-S17-Q7",
+    "R-S21-Q7",
+    "R-S22-Q7",
+    "R-S23-Q7",
+    "R-S29-Q7",
+    "R-S30-Q7",
+    "R-S31-Q7",
+    "R-S37-Q7",
+    "R-S45-Q7",
+    "R-S80-Q7"
+   ]
+  },
+  {
+   "concept_id": "nodepend",
+   "display_word": "Not depending on children",
+   "theme_id": "T1",
+   "interpretation": "Wanting not to burden or rely on the next generation.",
+   "participant_count": 4,
+   "response_count": 7,
+   "related_concept_ids": [
+    "fin"
+   ],
+   "supporting_response_ids": [
+    "R-I01-05",
+    "R-I01-06",
+    "R-I01-13",
+    "R-I02-14",
+    "R-I03-18",
+    "R-I03-23",
+    "R-I04-29"
+   ]
+  },
+  {
+   "concept_id": "freedom",
+   "display_word": "My life, my way",
+   "theme_id": "T1",
+   "interpretation": "Doing things in your own way, even when family worries.",
+   "participant_count": 7,
+   "response_count": 11,
+   "related_concept_ids": [
+    "safety"
+   ],
+   "supporting_response_ids": [
+    "R-I01-03",
+    "R-I02-14",
+    "R-I03-17",
+    "R-I03-19",
+    "R-I03-20",
+    "R-I07-43",
+    "R-I07-44",
+    "R-I08-46",
+    "R-I09-48",
+    "R-I09-49",
+    "R-I10-52"
+   ]
+  },
+  {
+   "concept_id": "dignity",
+   "display_word": "Respect & not being treated as old",
+   "theme_id": "T1",
+   "interpretation": "Being met as capable rather than as \"a senior\".",
+   "participant_count": 5,
+   "response_count": 8,
+   "related_concept_ids": [
+    "autonomy"
+   ],
+   "supporting_response_ids": [
+    "R-I01-11",
+    "R-I04-27",
+    "R-I04-30",
+    "R-I05-37",
+    "R-I06-42",
+    "R-I10-53",
+    "R-I10-54",
+    "R-I10-56"
+   ]
+  },
+  {
+   "concept_id": "indep",
+   "display_word": "Independence (survey option)",
+   "theme_id": "T1",
+   "interpretation": "Ticked as a contributor to a good life after 60. A survey choice, not a personal definition.",
+   "participant_count": 35,
+   "response_count": 35,
+   "related_concept_ids": [
+    "companion",
+    "purpose"
+   ],
+   "supporting_response_ids": [
+    "R-S01-Q7",
+    "R-S05-Q7",
+    "R-S06-Q7",
+    "R-S07-Q7",
+    "R-S09-Q7",
+    "R-S10-Q7",
+    "R-S12-Q7",
+    "R-S13-Q7",
+    "R-S14-Q7",
+    "R-S15-Q7",
+    "R-S26-Q7",
+    "R-S30-Q7",
+    "R-S33-Q7",
+    "R-S35-Q7",
+    "R-S37-Q7",
+    "R-S40-Q7",
+    "R-S41-Q7",
+    "R-S45-Q7",
+    "R-S46-Q7",
+    "R-S47-Q7",
+    "R-S52-Q7",
+    "R-S55-Q7",
+    "R-S59-Q7",
+    "R-S60-Q7",
+    "R-S64-Q7",
+    "R-S65-Q7",
+    "R-S69-Q7",
+    "R-S71-Q7",
+    "R-S73-Q7",
+    "R-S74-Q7",
+    "R-S76-Q7",
+    "R-S77-Q7",
+    "R-S79-Q7",
+    "R-S80-Q7",
+    "R-S81-Q7"
+   ]
+  },
+  {
+   "concept_id": "rely",
+   "display_word": "Having someone to rely on",
+   "theme_id": "T2",
+   "interpretation": "Knowing a person is there: spouse, family, neighbours.",
+   "participant_count": 4,
+   "response_count": 5,
+   "related_concept_ids": [
+    "askhelp"
+   ],
+   "supporting_response_ids": [
+    "R-I01-09",
+    "R-I05-34",
+    "R-I06-38",
+    "R-I10-57",
+    "R-I10-58"
+   ]
+  },
+  {
+   "concept_id": "askhelp",
+   "display_word": "Being able to ask for help",
+   "theme_id": "T2",
+   "interpretation": "Choosing when to take help, on your own terms.",
+   "participant_count": 6,
+   "response_count": 10,
+   "related_concept_ids": [
+    "autonomy",
+    "doit",
+    "rely",
+    "trust"
+   ],
+   "supporting_response_ids": [
+    "R-I01-07",
+    "R-I01-08",
+    "R-I04-28",
+    "R-I06-38",
+    "R-I06-39",
+    "R-I09-48",
+    "R-I09-49",
+    "R-I09-50",
+    "R-I10-58",
+    "R-S11-Q16"
+   ]
+  },
+  {
+   "concept_id": "autonomy",
+   "display_word": "Help without losing control",
+   "theme_id": "T2",
+   "interpretation": "Support that adds to a life rather than taking it over.",
+   "participant_count": 7,
+   "response_count": 8,
+   "related_concept_ids": [
+    "askhelp",
+    "dignity"
+   ],
+   "supporting_response_ids": [
+    "R-I01-07",
+    "R-I09-50",
+    "R-I10-53",
+    "R-I10-54",
+    "R-S40-Q15",
+    "R-S11-Q16",
+    "R-S66-Q16",
+    "R-S71-Q16"
+   ]
+  },
+  {
+   "concept_id": "trust",
+   "display_word": "Trust",
+   "theme_id": "T2",
+   "interpretation": "Who can be trusted inside the home and the care relationship.",
+   "participant_count": 12,
+   "response_count": 12,
+   "related_concept_ids": [
+    "askhelp"
+   ],
+   "supporting_response_ids": [
+    "R-I01-12",
+    "R-S04-Q15",
+    "R-S06-Q15",
+    "R-S13-Q15",
+    "R-S29-Q15",
+    "R-S51-Q15",
+    "R-S55-Q15",
+    "R-S56-Q15",
+    "R-S58-Q15",
+    "R-S62-Q15",
+    "R-S71-Q15",
+    "R-S78-Q15"
+   ]
+  },
+  {
+   "concept_id": "health",
+   "display_word": "Health & mobility",
+   "theme_id": "T3",
+   "interpretation": "Body and mind as the ground that independence stands on.",
+   "participant_count": 5,
+   "response_count": 7,
+   "related_concept_ids": [
+    "doit"
+   ],
+   "supporting_response_ids": [
+    "R-I01-13",
+    "R-I03-22",
+    "R-I05-35",
+    "R-I05-36",
+    "R-I05-37",
+    "R-I06-42",
+    "R-I10-56"
+   ]
+  },
+  {
+   "concept_id": "safety",
+   "display_word": "Safety & emergencies",
+   "theme_id": "T3",
+   "interpretation": "The fall, the night, the unanswered call.",
+   "participant_count": 11,
+   "response_count": 14,
+   "related_concept_ids": [
+    "freedom"
+   ],
+   "supporting_response_ids": [
+    "R-I02-16",
+    "R-I03-20",
+    "R-I03-21",
+    "R-I07-44",
+    "R-I07-45",
+    "R-I08-46",
+    "R-I08-47",
+    "R-S05-Q15",
+    "R-S06-Q15",
+    "R-S30-Q15",
+    "R-S48-Q15",
+    "R-S60-Q15",
+    "R-S70-Q15",
+    "R-S80-Q15"
+   ]
+  },
+  {
+   "concept_id": "physical",
+   "display_word": "Physical activity",
+   "theme_id": "T3",
+   "interpretation": "Walking and exercise as part of staying capable.",
+   "participant_count": 18,
+   "response_count": 18,
+   "related_concept_ids": [],
+   "supporting_response_ids": [
+    "R-I04-33",
+    "R-I10-59",
+    "R-S03-Q7",
+    "R-S05-Q7",
+    "R-S06-Q7",
+    "R-S17-Q7",
+    "R-S18-Q7",
+    "R-S19-Q7",
+    "R-S21-Q7",
+    "R-S26-Q7",
+    "R-S34-Q7",
+    "R-S35-Q7",
+    "R-S50-Q7",
+    "R-S57-Q7",
+    "R-S58-Q7",
+    "R-S61-Q7",
+    "R-S62-Q7",
+    "R-S63-Q7"
+   ]
+  },
+  {
+   "concept_id": "companion",
+   "display_word": "Companionship",
+   "theme_id": "T4",
+   "interpretation": "Someone to talk to; the counter to loneliness.",
+   "participant_count": 38,
+   "response_count": 43,
+   "related_concept_ids": [
+    "fam",
+    "indep"
+   ],
+   "supporting_response_ids": [
+    "R-I01-09",
+    "R-I01-10",
+    "R-I02-15",
+    "R-I03-24",
+    "R-I09-51",
+    "R-S01-Q7",
+    "R-S03-Q7",
+    "R-S07-Q7",
+    "R-S09-Q7",
+    "R-S10-Q7",
+    "R-S17-Q7",
+    "R-S19-Q7",
+    "R-S20-Q7",
+    "R-S22-Q7",
+    "R-S26-Q7",
+    "R-S27-Q7",
+    "R-S28-Q7",
+    "R-S29-Q7",
+    "R-S31-Q7",
+    "R-S32-Q7",
+    "R-S34-Q7",
+    "R-S44-Q7",
+    "R-S47-Q7",
+    "R-S48-Q7",
+    "R-S51-Q7",
+    "R-S53-Q7",
+    "R-S54-Q7",
+    "R-S56-Q7",
+    "R-S59-Q7",
+    "R-S60-Q7",
+    "R-S65-Q7",
+    "R-S70-Q7",
+    "R-S73-Q7",
+    "R-S76-Q7",
+    "R-S77-Q7",
+    "R-S78-Q7",
+    "R-S81-Q7",
+    "R-S07-Q15",
+    "R-S34-Q15",
+    "R-S59-Q15",
+    "R-S66-Q15",
+    "R-S77-Q15",
+    "R-S79-Q15"
+   ]
+  },
+  {
+   "concept_id": "fam",
+   "display_word": "Family",
+   "theme_id": "T4",
+   "interpretation": "Family interaction and understanding at home.",
+   "participant_count": 28,
+   "response_count": 28,
+   "related_concept_ids": [
+    "companion",
+    "purpose"
+   ],
+   "supporting_response_ids": [
+    "R-I01-09",
+    "R-I04-31",
+    "R-S01-Q7",
+    "R-S02-Q7",
+    "R-S04-Q7",
+    "R-S08-Q7",
+    "R-S11-Q7",
+    "R-S17-Q7",
+    "R-S18-Q7",
+    "R-S23-Q7",
+    "R-S24-Q7",
+    "R-S25-Q7",
+    "R-S27-Q7",
+    "R-S29-Q7",
+    "R-S31-Q7",
+    "R-S36-Q7",
+    "R-S42-Q7",
+    "R-S43-Q7",
+    "R-S44-Q7",
+    "R-S48-Q7",
+    "R-S49-Q7",
+    "R-S51-Q7",
+    "R-S53-Q7",
+    "R-S54-Q7",
+    "R-S56-Q7",
+    "R-S70-Q7",
+    "R-S72-Q7",
+    "R-S78-Q7"
+   ]
+  },
+  {
+   "concept_id": "purpose",
+   "display_word": "Sense of purpose",
+   "theme_id": "T4",
+   "interpretation": "Something to get up for after retirement.",
+   "participant_count": 37,
+   "response_count": 37,
+   "related_concept_ids": [
+    "doit",
+    "fam",
+    "hobby",
+    "indep",
+    "social",
+    "travel"
+   ],
+   "supporting_response_ids": [
+    "R-I03-25",
+    "R-I06-40",
+    "R-I10-55",
+    "R-S02-Q7",
+    "R-S03-Q7",
+    "R-S04-Q7",
+    "R-S05-Q7",
+    "R-S06-Q7",
+    "R-S08-Q7",
+    "R-S14-Q7",
+    "R-S16-Q7",
+    "R-S18-Q7",
+    "R-S21-Q7",
+    "R-S22-Q7",
+    "R-S23-Q7",
+    "R-S24-Q7",
+    "R-S25-Q7",
+    "R-S26-Q7",
+    "R-S27-Q7",
+    "R-S28-Q7",
+    "R-S29-Q7",
+    "R-S32-Q7",
+    "R-S35-Q7",
+    "R-S38-Q7",
+    "R-S42-Q7",
+    "R-S43-Q7",
+    "R-S46-Q7",
+    "R-S49-Q7",
+    "R-S52-Q7",
+    "R-S55-Q7",
+    "R-S64-Q7",
+    "R-S69-Q7",
+    "R-S71-Q7",
+    "R-S72-Q7",
+    "R-S74-Q7",
+    "R-S79-Q7",
+    "R-S67-Q15"
+   ]
+  },
+  {
+   "concept_id": "social",
+   "display_word": "Social & community",
+   "theme_id": "T4",
+   "interpretation": "Gatherings, groups, a life outside the home.",
+   "participant_count": 21,
+   "response_count": 21,
+   "related_concept_ids": [
+    "hobby",
+    "purpose"
+   ],
+   "supporting_response_ids": [
+    "R-I03-26",
+    "R-S06-Q7",
+    "R-S18-Q7",
+    "R-S20-Q7",
+    "R-S21-Q7",
+    "R-S23-Q7",
+    "R-S24-Q7",
+    "R-S25-Q7",
+    "R-S26-Q7",
+    "R-S27-Q7",
+    "R-S28-Q7",
+    "R-S30-Q7",
+    "R-S31-Q7",
+    "R-S66-Q7",
+    "R-S67-Q7",
+    "R-S68-Q7",
+    "R-S75-Q7",
+    "R-S08-Q15",
+    "R-S42-Q15",
+    "R-S46-Q15",
+    "R-S73-Q15"
+   ]
+  },
+  {
+   "concept_id": "spirit",
+   "display_word": "Faith & spiritual practice",
+   "theme_id": "T4",
+   "interpretation": "Prayer and meditation as steadiness.",
+   "participant_count": 2,
+   "response_count": 2,
+   "related_concept_ids": [],
+   "supporting_response_ids": [
+    "R-I04-32",
+    "R-I06-41"
+   ]
+  },
+  {
+   "concept_id": "hobby",
+   "display_word": "Hobbies & recreation",
+   "theme_id": "T4",
+   "interpretation": "Leisure as part of a good life (survey Q7).",
+   "participant_count": 20,
+   "response_count": 20,
+   "related_concept_ids": [
+    "purpose",
+    "social"
+   ],
+   "supporting_response_ids": [
+    "R-S02-Q7",
+    "R-S03-Q7",
+    "R-S04-Q7",
+    "R-S07-Q7",
+    "R-S13-Q7",
+    "R-S16-Q7",
+    "R-S19-Q7",
+    "R-S23-Q7",
+    "R-S24-Q7",
+    "R-S26-Q7",
+    "R-S28-Q7",
+    "R-S30-Q7",
+    "R-S31-Q7",
+    "R-S35-Q7",
+    "R-S37-Q7",
+    "R-S38-Q7",
+    "R-S66-Q7",
+    "R-S67-Q7",
+    "R-S68-Q7",
+    "R-S75-Q7"
+   ]
+  },
+  {
+   "concept_id": "travel",
+   "display_word": "Ability to travel",
+   "theme_id": "T4",
+   "interpretation": "Getting around and going places (survey Q7).",
+   "participant_count": 16,
+   "response_count": 16,
+   "related_concept_ids": [
+    "purpose"
+   ],
+   "supporting_response_ids": [
+    "R-S02-Q7",
+    "R-S16-Q7",
+    "R-S22-Q7",
+    "R-S23-Q7",
+    "R-S25-Q7",
+    "R-S26-Q7",
+    "R-S28-Q7",
+    "R-S29-Q7",
+    "R-S32-Q7",
+    "R-S39-Q7",
+    "R-S50-Q7",
+    "R-S57-Q7",
+    "R-S58-Q7",
+    "R-S61-Q7",
+    "R-S62-Q7",
+    "R-S63-Q7"
+   ]
+  },
+  {
+   "concept_id": "cost",
+   "display_word": "Cost",
+   "theme_id": "T5",
+   "interpretation": "Care described as too expensive (survey Q15, keyword-coded).",
+   "participant_count": 8,
+   "response_count": 8,
+   "related_concept_ids": [],
+   "supporting_response_ids": [
+    "R-S01-Q15",
+    "R-S15-Q15",
+    "R-S23-Q15",
+    "R-S26-Q15",
+    "R-S51-Q15",
+    "R-S68-Q15",
+    "R-S69-Q15",
+    "R-S74-Q15"
+   ]
+  },
+  {
+   "concept_id": "daily",
+   "display_word": "Everyday support gap",
+   "theme_id": "T5",
+   "interpretation": "Small daily needs, paperwork and banking without support (survey Q15, keyword-coded).",
+   "participant_count": 11,
+   "response_count": 11,
+   "related_concept_ids": [],
+   "supporting_response_ids": [
+    "R-S11-Q15",
+    "R-S18-Q15",
+    "R-S20-Q15",
+    "R-S31-Q15",
+    "R-S37-Q15",
+    "R-S44-Q15",
+    "R-S49-Q15",
+    "R-S61-Q15",
+    "R-S63-Q15",
+    "R-S75-Q15",
+    "R-S81-Q15"
+   ]
+  },
+  {
+   "concept_id": "aware",
+   "display_word": "Not knowing where to turn",
+   "theme_id": "T5",
+   "interpretation": "Unclear or unknown services (survey Q15, keyword-coded).",
+   "participant_count": 6,
+   "response_count": 6,
+   "related_concept_ids": [],
+   "supporting_response_ids": [
+    "R-S09-Q15",
+    "R-S43-Q15",
+    "R-S45-Q15",
+    "R-S47-Q15",
+    "R-S50-Q15",
+    "R-S62-Q15"
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "theme_id": "T1",
+   "theme_name": "Self-reliance & control",
+   "description": "Doing things yourself, deciding for yourself, not depending on others.",
+   "color": "#9b5cff",
+   "associated_concept_ids": [
+    "doit",
+    "fin",
+    "nodepend",
+    "freedom",
+    "dignity",
+    "indep"
+   ]
+  },
+  {
+   "theme_id": "T2",
+   "theme_name": "Relying on others",
+   "description": "Having people to turn to, and the terms on which help is welcome.",
+   "color": "#3fb8af",
+   "associated_concept_ids": [
+    "rely",
+    "askhelp",
+    "autonomy",
+    "trust"
+   ]
+  },
+  {
+   "theme_id": "T3",
+   "theme_name": "Body & safety",
+   "description": "Health, mobility, emergencies and the worry that travels with them.",
+   "color": "#ff4d4d",
+   "associated_concept_ids": [
+    "health",
+    "safety",
+    "physical"
+   ]
+  },
+  {
+   "theme_id": "T4",
+   "theme_name": "Connection & meaning",
+   "description": "Company, family, purpose, faith and things to look forward to.",
+   "color": "#ffc93c",
+   "associated_concept_ids": [
+    "companion",
+    "fam",
+    "purpose",
+    "social",
+    "spirit",
+    "hobby",
+    "travel"
+   ]
+  },
+  {
+   "theme_id": "T5",
+   "theme_name": "Gaps in the system",
+   "description": "What survey respondents say is missing in senior care.",
+   "color": "#f2ead7",
+   "associated_concept_ids": [
+    "cost",
+    "daily",
+    "aware"
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "source_concept_id": "doit",
+   "target_concept_id": "fin",
+   "relationship_type": "defined together",
+   "supporting_response_ids": [
+    "R-I10-52"
+   ],
+   "supporting_participant_count": 1,
+   "evidence_status": "participant_stated",
+   "note": "Linked inside the same interview answer.",
+   "connection_id": "C01"
+  },
+  {
+   "source_concept_id": "fin",
+   "target_concept_id": "nodepend",
+   "relationship_type": "defined together",
+   "supporting_response_ids": [
+    "R-I01-05"
+   ],
+   "supporting_participant_count": 1,
+   "evidence_status": "participant_stated",
+   "note": "Savings framed as freedom from dependence on children.",
+   "connection_id": "C02"
+  },
+  {
+   "source_concept_id": "doit",
+   "target_concept_id": "askhelp",
+   "relationship_type": "coexist",
+   "supporting_response_ids": [
+    "R-I04-28"
+   ],
+   "supporting_participant_count": 1,
+   "evidence_status": "participant_stated",
+   "note": "Self-reliance and asking for help appear together, not as opposites.",
+   "connection_id": "C03"
+  },
+  {
+   "source_concept_id": "rely",
+   "target_concept_id": "askhelp",
+   "relationship_type": "coexist",
+   "supporting_response_ids": [
+    "R-I06-38",
+    "R-I10-58"
+   ],
+   "supporting_participant_count": 2,
+   "evidence_status": "participant_stated",
+   "note": "Relying on a spouse and taking help when needed in the same account.",
+   "connection_id": "C04"
+  },
+  {
+   "source_concept_id": "autonomy",
+   "target_concept_id": "askhelp",
+   "relationship_type": "conditions",
+   "supporting_response_ids": [
+    "R-I01-07",
+    "R-I09-50"
+   ],
+   "supporting_participant_count": 2,
+   "evidence_status": "participant_stated",
+   "note": "Help is welcome when it is not intrusion.",
+   "connection_id": "C05"
+  },
+  {
+   "source_concept_id": "autonomy",
+   "target_concept_id": "dignity",
+   "relationship_type": "conditions",
+   "supporting_response_ids": [
+    "R-I10-53",
+    "R-I10-54"
+   ],
+   "supporting_participant_count": 1,
+   "evidence_status": "participant_stated",
+   "note": "Over-protective help felt as being treated as old.",
+   "connection_id": "C06"
+  },
+  {
+   "source_concept_id": "freedom",
+   "target_concept_id": "safety",
+   "relationship_type": "tension",
+   "supporting_response_ids": [
+    "R-I03-20",
+    "R-I07-44",
+    "R-I08-46"
+   ],
+   "supporting_participant_count": 3,
+   "evidence_status": "participant_stated",
+   "note": "Adult children link a parent’s insistence on doing things alone to safety worry.",
+   "connection_id": "C07"
+  },
+  {
+   "source_concept_id": "companion",
+   "target_concept_id": "fam",
+   "relationship_type": "linked",
+   "supporting_response_ids": [
+    "R-I01-09"
+   ],
+   "supporting_participant_count": 1,
+   "evidence_status": "participant_stated",
+   "note": "Family around as the answer to being alone.",
+   "connection_id": "C08"
+  },
+  {
+   "source_concept_id": "health",
+   "target_concept_id": "doit",
+   "relationship_type": "enables",
+   "supporting_response_ids": [
+    "R-I05-35"
+   ],
+   "supporting_participant_count": 1,
+   "evidence_status": "participant_stated",
+   "note": "Capacity to manage tied to health.",
+   "connection_id": "C09"
+  },
+  {
+   "source_concept_id": "purpose",
+   "target_concept_id": "doit",
+   "relationship_type": "researcher link",
+   "supporting_response_ids": [
+    "R-I10-55"
+   ],
+   "supporting_participant_count": 1,
+   "evidence_status": "researcher_interpretation",
+   "note": "Working on / staying occupied appears alongside self-reliance; the link is the researcher’s reading.",
+   "connection_id": "C10"
+  },
+  {
+   "source_concept_id": "trust",
+   "target_concept_id": "askhelp",
+   "relationship_type": "researcher link",
+   "supporting_response_ids": [
+    "R-S04-Q15",
+    "R-S06-Q15",
+    "R-S13-Q15",
+    "R-S29-Q15",
+    "R-S51-Q15",
+    "R-S55-Q15",
+    "R-S56-Q15",
+    "R-S58-Q15",
+    "R-S62-Q15",
+    "R-S71-Q15",
+    "R-S78-Q15",
+    "R-I01-07",
+    "R-I01-08",
+    "R-I04-28",
+    "R-I06-38",
+    "R-I06-39",
+    "R-I09-48",
+    "R-I09-49",
+    "R-I09-50",
+    "R-I10-58"
+   ],
+   "supporting_participant_count": 16,
+   "evidence_status": "researcher_interpretation",
+   "note": "Survey trust concerns and interview refusals of caregivers may shape who help is accepted from; not stated directly.",
+   "connection_id": "C11"
+  },
+  {
+   "source_concept_id": "companion",
+   "target_concept_id": "indep",
+   "relationship_type": "co-selected in survey Q7",
+   "supporting_response_ids": [
+    "R-S01-Q7",
+    "R-S07-Q7",
+    "R-S09-Q7",
+    "R-S10-Q7",
+    "R-S26-Q7",
+    "R-S47-Q7",
+    "R-S59-Q7",
+    "R-S60-Q7",
+    "R-S65-Q7",
+    "R-S73-Q7",
+    "R-S76-Q7",
+    "R-S77-Q7",
+    "R-S81-Q7"
+   ],
+   "supporting_participant_count": 13,
+   "evidence_status": "co_selected",
+   "note": "Both options ticked by the same respondent. Not a stated causal link.",
+   "connection_id": "C12"
+  },
+  {
+   "source_concept_id": "fam",
+   "target_concept_id": "purpose",
+   "relationship_type": "co-selected in survey Q7",
+   "supporting_response_ids": [
+    "R-S02-Q7",
+    "R-S04-Q7",
+    "R-S08-Q7",
+    "R-S18-Q7",
+    "R-S23-Q7",
+    "R-S24-Q7",
+    "R-S25-Q7",
+    "R-S27-Q7",
+    "R-S29-Q7",
+    "R-S42-Q7",
+    "R-S43-Q7",
+    "R-S49-Q7",
+    "R-S72-Q7"
+   ],
+   "supporting_participant_count": 13,
+   "evidence_status": "co_selected",
+   "note": "Both options ticked by the same respondent. Not a stated causal link.",
+   "connection_id": "C13"
+  },
+  {
+   "source_concept_id": "indep",
+   "target_concept_id": "purpose",
+   "relationship_type": "co-selected in survey Q7",
+   "supporting_response_ids": [
+    "R-S05-Q7",
+    "R-S06-Q7",
+    "R-S14-Q7",
+    "R-S26-Q7",
+    "R-S35-Q7",
+    "R-S46-Q7",
+    "R-S52-Q7",
+    "R-S55-Q7",
+    "R-S64-Q7",
+    "R-S69-Q7",
+    "R-S71-Q7",
+    "R-S74-Q7",
+    "R-S79-Q7"
+   ],
+   "supporting_participant_count": 13,
+   "evidence_status": "co_selected",
+   "note": "Both options ticked by the same respondent. Not a stated causal link.",
+   "connection_id": "C14"
+  },
+  {
+   "source_concept_id": "hobby",
+   "target_concept_id": "purpose",
+   "relationship_type": "co-selected in survey Q7",
+   "supporting_response_ids": [
+    "R-S02-Q7",
+    "R-S03-Q7",
+    "R-S04-Q7",
+    "R-S16-Q7",
+    "R-S23-Q7",
+    "R-S24-Q7",
+    "R-S26-Q7",
+    "R-S28-Q7",
+    "R-S35-Q7",
+    "R-S38-Q7"
+   ],
+   "supporting_participant_count": 10,
+   "evidence_status": "co_selected",
+   "note": "Both options ticked by the same respondent. Not a stated causal link.",
+   "connection_id": "C15"
+  },
+  {
+   "source_concept_id": "hobby",
+   "target_concept_id": "social",
+   "relationship_type": "co-selected in survey Q7",
+   "supporting_response_ids": [
+    "R-S23-Q7",
+    "R-S24-Q7",
+    "R-S26-Q7",
+    "R-S28-Q7",
+    "R-S30-Q7",
+    "R-S31-Q7",
+    "R-S66-Q7",
+    "R-S67-Q7",
+    "R-S68-Q7",
+    "R-S75-Q7"
+   ],
+   "supporting_participant_count": 10,
+   "evidence_status": "co_selected",
+   "note": "Both options ticked by the same respondent. Not a stated causal link.",
+   "connection_id": "C16"
+  },
+  {
+   "source_concept_id": "purpose",
+   "target_concept_id": "travel",
+   "relationship_type": "co-selected in survey Q7",
+   "supporting_response_ids": [
+    "R-S02-Q7",
+    "R-S16-Q7",
+    "R-S22-Q7",
+    "R-S23-Q7",
+    "R-S25-Q7",
+    "R-S26-Q7",
+    "R-S28-Q7",
+    "R-S29-Q7",
+    "R-S32-Q7"
+   ],
+   "supporting_participant_count": 9,
+   "evidence_status": "co_selected",
+   "note": "Both options ticked by the same respondent. Not a stated causal link.",
+   "connection_id": "C17"
+  },
+  {
+   "source_concept_id": "purpose",
+   "target_concept_id": "social",
+   "relationship_type": "co-selected in survey Q7",
+   "supporting_response_ids": [
+    "R-S06-Q7",
+    "R-S18-Q7",
+    "R-S21-Q7",
+    "R-S23-Q7",
+    "R-S24-Q7",
+    "R-S25-Q7",
+    "R-S26-Q7",
+    "R-S27-Q7",
+    "R-S28-Q7"
+   ],
+   "supporting_participant_count": 9,
+   "evidence_status": "co_selected",
+   "note": "Both options ticked by the same respondent. Not a stated causal link.",
+   "connection_id": "C18"
+  }
+ ]
+}
