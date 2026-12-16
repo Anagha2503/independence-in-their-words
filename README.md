@@ -1,26 +1,19 @@
 # Independence, in their words
 
-A static research storytelling site and a moderated community voice wall.
+A static research storytelling site and moderated community voice wall.
 
-## GitHub Pages
+## Deployment
 
-This repository is served from its root using GitHub Pages. The public site is `/`; the private moderation interface is `/admin/` and requires an existing Supabase admin login. Pages hosting does not protect the admin HTML itself, so do not put credentials or secrets in it.
+The complete website lives in `site/`. GitHub Actions publishes that directory to GitHub Pages on every push to `main` and supports manual runs. The Pages artifact includes the five-chapter research site, the community form JavaScript and CSS, the public Supabase client configuration, the source research JSON, and the admin dashboard at `/admin/`.
 
-## Supabase setup
+Database SQL is kept in `supabase-sql/`, outside the deployed website artifact. Only the `site/` directory is uploaded to Pages.
 
-The HTML contains the Supabase project URL and public publishable key. These are intended for browser use; never replace the publishable key with a `service_role` or secret key.
+## Supabase
 
-For the existing project, run `supabase-sql/migration_001_community_form.sql` in the Supabase SQL editor. After the updated site is deployed, run `supabase-sql/migration_002_lock_legacy_column.sql`. Do not run `schema.sql`; it is for a brand-new database.
+The site points to the existing Supabase project and uses only its public publishable key in browser code. Never place a service-role key, secret key, or password in this repository.
 
-The SQL migration preserves existing submissions and limits public reads to approved responses and the display fields. The demographic answers remain private. Disable public sign-ups in Supabase Auth and make sure the owner account exists before inserting that account's UUID into `public.admins`.
+Migration 001 has already been run successfully on the live database. Do not run it again. Migration 002 only revokes the `anon` role's `SELECT` privilege on the legacy `respondent_type` column in `public.community_submissions`; it changes no rows and does not alter moderator access. Apply it after verifying the deployed site, because the community wall reads only `id`, `response_text`, `approved_at`, `font_style`, and `font_color` and no longer needs that legacy column.
 
-To register the admin user after the account exists:
+`schema.sql` is for a brand-new project only. Do not use it on the existing database.
 
-```sql
-insert into public.admins (user_id)
-select id from auth.users where email = 'your-admin-email@example.com'
-on conflict do nothing;
-```
-
-Only use that email if it is the email on the existing Supabase Auth user. Do not add passwords or secret keys to this repository.
-
+The admin dashboard requires an existing Supabase Auth user who is registered in `public.admins`. Public visitors cannot moderate submissions. Keep public Auth sign-ups disabled; do not create a new Supabase project or account to complete this deployment.
